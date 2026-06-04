@@ -1,0 +1,7 @@
+node_modules/
+.next/
+public/stage1-results/
+public/stage1-pdf-results/
+public/stage2-state.json
+
+tsconfig.tsbuildinfo
